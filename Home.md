@@ -1,4 +1,4 @@
-# ewsdocker/docker-alpine-htop
+# ewsdocker/alpine-htop
 --------------------- 
 
 This is a very small (8 MB) **Alpine Linux** docker implementation of the *htop* example in the **docker run** reference (see below).  It is a simple example of the use of the built-in **PID Namespace** (*--pid=*) Linux virtualization.
